@@ -1,0 +1,25 @@
+# devs-sandbox
+
+A minimal TypeScript hello-world project for testing the devs platform workflow.
+
+Requires Node.js 26.8.2 or newer and npm. Node runs the TypeScript files directly.
+
+```sh
+npm ci
+npm start
+```
+
+Expected output:
+
+```text
+Hello, world!
+```
+
+Run the output test and check TypeScript types:
+
+```sh
+npm test
+npm run typecheck
+```
+
+The test launches the application and checks its exact output. There are no runtime dependencies.
