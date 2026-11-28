@@ -15,6 +15,18 @@ Expected output:
 Hello, world!
 ```
 
+Pass an optional name as the first argument:
+
+```sh
+npm start -- Ada
+# Hello, Ada!
+
+npm start -- "Ada Lovelace"
+# Hello, Ada Lovelace!
+```
+
+Omit the argument to keep the default `Hello, world!` greeting.
+
 Run the output test and check TypeScript types:
 
 ```sh
