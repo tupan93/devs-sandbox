@@ -9,6 +9,8 @@ npm ci
 npm start
 ```
 
+Use `npm start` after installing dependencies to print `Hello, world!` and exit.
+
 Expected output:
 
 ```text
