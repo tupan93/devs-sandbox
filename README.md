@@ -15,6 +15,8 @@ Expected output:
 Hello, world!
 ```
 
+## Running tests
+
 For a clean local setup, run `npm ci` before `npm test`.
 
 Run the output test and check TypeScript types:
