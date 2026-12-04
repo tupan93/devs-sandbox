@@ -26,6 +26,8 @@ npm test
 npm run typecheck
 ```
 
+Run `npm run typecheck` to check TypeScript types without starting the app.
+
 The test launches the application and checks its exact output. There are no runtime dependencies.
 
 Local QA smoke test: run `npm test`.
